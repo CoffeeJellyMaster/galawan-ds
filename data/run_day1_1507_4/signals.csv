@@ -1,0 +1,12 @@
+node,preset,main_road,x_m,y_m,cycle_s,phases,queue_now,max_queue,delay_veh_h,crossings,corridor
+4358,"C' T-junction, no arrow (45 / 25)","Mabini Avenue",-1904.74,15722.5,49,"Main road (all moves) 31s | Side road (left / right) 17s",0,3,0.377667,396,-1
+6111,"C  T-junction + left arrow (45 / 10 / 25)","San Antonio Barangay Road",-2050.48,18761.9,57,"Main road green (left = yield) 31s | Main road left arrow 8s | Side road (left / right) 17s",0,10,3.15919,916,-1
+6777,"C  T-junction + left arrow (45 / 10 / 25)","National Highway 1",-1271.88,30002,57,"Main road green (left = yield) 31s | Main road left arrow 8s | Side road (left / right) 17s",0,8,2.81242,1246,-1
+7804,"C  T-junction + left arrow (45 / 10 / 25)","National Highway",-853.64,29246.2,57,"Main road green (left = yield) 31s | Main road left arrow 8s | Side road (left / right) 17s",0,32,14.1561,4857,1
+6657,"A  Main 4-way (60 / 15 left / 90 red)","National Highway",-109.87,28245.4,108,"Axis A green (left = yield) 42s | Axis A left arrow 12s | Axis B green (left = yield) 42s | Axis B left arrow 12s",1,12,5.97057,1107,1
+9453,"A  Main 4-way (60 / 15 left / 90 red)","President Jose P. Laurel Highway",-6932.58,-6935.94,108,"Axis A green (left = yield) 42s | Axis A left arrow 12s | Axis B green (left = yield) 42s | Axis B left arrow 12s",1,13,7.95404,1432,-1
+9820,"C  T-junction + left arrow (45 / 10 / 25)","Chief Justice Q. C. Makalintal Avenue",-6428.17,-6943.44,57,"Main road green (left = yield) 31s | Main road left arrow 8s | Side road (left / right) 17s",0,5,1.41733,823,-1
+10079,"A  Main 4-way (60 / 15 left / 90 red)","P. Burgos Street",-11504.8,-19814.7,108,"Axis A green (left = yield) 42s | Axis A left arrow 12s | Axis B green (left = yield) 42s | Axis B left arrow 12s",2,17,13.9082,2283,-1
+10088,"C  T-junction + left arrow (45 / 10 / 25)","National Highway 439",-10081.1,-20717.5,57,"Main road green (left = yield) 31s | Main road left arrow 8s | Side road (left / right) 17s",0,23,6.14603,2397,-1
+10159,"C  T-junction + left arrow (45 / 10 / 25)","Rizal Avenue",-11624.8,-20486.5,57,"Main road green (left = yield) 31s | Main road left arrow 8s | Side road (left / right) 17s",2,7,3.9019,1612,0
+11347,"A  Main 4-way (60 / 15 left / 90 red)","Rizal Avenue",-12061.4,-20577.2,108,"Axis A green (left = yield) 42s | Axis A left arrow 12s | Axis B green (left = yield) 42s | Axis B left arrow 12s",0,7,4.95039,969,0

@@ -1,0 +1,498 @@
+site,kind,x_m,y_m,capacity,assigned_real,arrivals_agents,present_agents,present_real,off_map
+"LCC Silvercrest Building 3",School,253.266,-155.603,3213,3225,129,60,1500,0
+"The Karrussian Academy of Lipa",School,-823.22,614.617,305,325,13,13,325,0
+"School campus 1",School,776.756,445.232,2024,2025,81,37,925,0
+"School campus 2",School,-135.968,-446.428,352,375,15,6,150,0
+"School campus 3",School,146.803,-456.081,421,425,17,10,250,0
+"School campus 4",School,-722.703,125.682,3083,3100,122,64,1600,0
+"School campus 5",School,-53.7254,87.065,904,925,37,17,425,0
+"Cardona Clinic",School,-152.214,-112.004,150,150,6,3,75,0
+"School campus 6",School,-275.812,1388.34,657,675,27,12,300,0
+"School campus 7",School,-1122.43,428.547,268,275,10,7,175,0
+"School campus 8",School,-343.478,-165.587,1886,1900,76,41,1025,0
+"School campus 9",School,-614.071,-149.022,150,150,6,4,100,0
+"School campus 10",School,-229.592,-208.508,150,150,6,3,75,0
+"School campus 11",School,199.583,1247.7,150,150,6,2,50,0
+"School campus 12",School,-300.386,658.67,2557,2575,103,52,1300,0
+"Student Center",School,-1958.07,68.8234,4324,4325,171,77,1925,0
+"School campus 13",School,-1467.56,-2107.65,906,925,37,23,575,0
+"School campus 14",School,-281.552,-1996.93,984,1000,40,16,400,0
+"School campus 15",School,-1971.81,-2208.32,2179,2200,88,50,1250,0
+"Junior High School Building",School,-1614.57,94.2953,2955,2975,117,58,1450,0
+"School campus 16",School,-1794.44,-69.1873,306,325,12,7,175,0
+"School campus 17",School,-2259.08,-1379.28,2050,2050,82,43,1075,0
+"School campus 18",School,-1856.1,176.17,1098,1100,44,18,450,0
+"School campus 19",School,-751.775,-3262.99,410,425,17,11,275,0
+"University of Batangas Lipa Campus",School,-448.801,2988.91,1846,1850,74,34,850,0
+"School campus 20",School,-2390.34,4670.28,1125,1125,45,19,475,0
+"School campus 21",School,-2357.34,4440.24,1277,1300,52,20,500,0
+"School campus 22",School,-2668.71,3896.11,854,875,35,16,400,0
+"School campus 23",School,155.764,1869.43,1146,1150,46,19,475,0
+"School campus 24",School,-1908.22,1888.28,163,175,7,4,100,0
+"School campus 25",School,550.241,3790.46,3225,3225,129,66,1650,0
+"School campus 26",School,-1830.79,594.85,3165,3175,127,72,1800,0
+"School campus 27",School,-800.441,3054.78,150,150,6,2,50,0
+"School campus 28",School,-27.6367,1711.84,505,525,21,12,300,0
+"School campus 29",School,3230.34,-4108.7,2956,2975,119,58,1450,0
+"School campus 30",School,4296.9,-2829.99,882,900,36,24,600,0
+"School campus 31",School,2360.33,-107.404,522,525,21,10,250,0
+"School campus 32",School,2154.31,2912.21,1492,1500,60,31,775,0
+"Dagatan Elementary School",School,1981.26,2691.93,842,850,34,18,450,0
+"School campus 33",School,3059.89,339.018,461,475,19,11,275,0
+"School campus 34",School,4308.02,1933.85,1081,1100,44,21,525,0
+"School campus 35",School,5239.54,2160.21,449,450,18,9,225,0
+"School campus 36",School,4654.88,3342.87,746,750,30,11,275,0
+"School campus 37",School,4296.69,4239.75,943,950,38,23,575,0
+"School campus 38",School,1525.36,2479.06,457,475,19,8,200,0
+"School campus 39",School,3799.38,4530.64,504,525,21,8,200,0
+"School campus 40",School,473.365,6522.61,2160,2175,87,37,925,0
+"School campus 41",School,-4881.73,-610.073,508,525,21,13,325,0
+"School campus 42",School,-3110.99,282.774,1200,1200,47,29,725,0
+"School campus 43",School,-5852.05,-1353.16,178,200,8,3,75,0
+"School campus 44",School,-4767.27,-400.815,501,525,21,9,225,0
+"School campus 45",School,-4469.39,-124.728,197,200,8,5,125,0
+"School campus 46",School,-4334.07,-2912.37,525,525,21,12,300,0
+"School campus 47",School,-1530.91,-7246.54,439,450,18,4,100,0
+"School campus 48",School,-134.548,-5283.57,364,375,15,7,175,0
+"School campus 49",School,-475.855,-7817.49,1475,1475,59,28,700,0
+"School campus 50",School,-2967.81,-4641.76,580,600,24,16,400,0
+"School campus 51",School,1035.99,-7262.9,778,800,31,13,325,0
+"School campus 52",School,-1689.37,-5256.35,434,450,18,7,175,0
+"School campus 53",School,-5104.83,1404.11,465,475,19,8,200,0
+"School campus 54",School,-3673.13,957.205,150,150,6,4,100,0
+"School campus 55",School,-4650.91,4644.3,411,425,17,5,125,0
+"School campus 56",School,-3312.23,1342.93,1746,1750,70,37,925,0
+"School campus 57",School,-3670.1,831.25,150,150,6,5,125,0
+"School campus 58",School,-4069.87,3086.66,486,500,20,11,275,0
+"School campus 59",School,-5129.82,1742.9,317,325,13,7,175,0
+"School campus 60",School,-8347.89,-580.786,261,275,11,4,100,0
+"School campus 61",School,1732.78,6727.3,717,725,29,12,300,0
+"School campus 62",School,2257.97,8384.52,708,725,29,18,450,0
+"School campus 63",School,1731.49,6269.93,256,275,11,6,150,0
+"School campus 64",School,-3930.18,5065.15,207,225,9,4,100,0
+"School campus 65",School,2326.35,-6089.76,559,575,23,14,350,0
+"School campus 66",School,8314.95,-2364.52,164,175,7,4,100,0
+"School campus 67",School,7706.31,-2599.4,172,175,7,3,75,0
+"School campus 68",School,6601.72,-2655.82,697,700,28,12,300,0
+"De La Salle Lipa",School,-1714.61,166.915,5292,5300,210,210,5250,0
+"SM City Lipa",Mall,-64.0005,1473.48,3496,3650,327,195,4875,0
+"Iglesia ni Cristo - Lokal ng Lipa",Workplace,113.394,-360.393,40,125,5,5,125,0
+"Gymnasium",Workplace,190.432,-151.804,31,100,4,4,100,0
+"MS Supermarket",Hospital,-127.956,68.42,4972,5050,517,301,7525,0
+"Our Lady of Mt. Carmel Church",Workplace,261.584,-724.669,322,350,14,14,350,0
+"Hapag",Workplace,146.686,1380.37,1728,1800,72,72,1800,0
+"Business block 1",Workplace,-62.867,1052.22,38,100,4,4,100,0
+"CAP Development Center",Mall,-1177.26,38.8825,4184,4250,439,240,6000,0
+"Petron",Hospital,-710.07,832.165,656,800,83,49,1225,0
+"Business block 2",Workplace,-780.456,1173.81,41,150,6,6,150,0
+"Eduardo M. Baroha Business Center",Mall,-227.982,1187.41,424,450,42,28,700,0
+"Business block 3",Hospital,-494.682,-869.502,160,225,15,10,250,0
+"Guadalupe Covered Court",Workplace,-660.838,-364.54,40,125,5,5,125,0
+"Divino Amor Parish Church",Workplace,-518.778,-257.182,165,325,13,13,325,0
+"R3 Business Center",Mall,362.337,344.406,641,775,76,47,1175,0
+"Business block 4",Workplace,-1444.86,1174.73,296,500,20,20,500,0
+"Barangay Sabang Sport Center",Mall,471.812,548.233,40,125,9,6,150,0
+"Lipa City Youth and Cultural Center",Mall,-653.881,61.1112,621,675,61,35,875,0
+"Lipa City Grand Terminal",Terminal,-235.357,1476.6,634,675,27,27,675,0
+"Trinity Business Center",Mall,-462.137,1018.92,194,275,22,13,325,0
+"Alfamart",Workplace,-8.28583,-339.324,110,250,10,10,250,0
+"Metrobank",Workplace,-871.075,499.282,879,1025,41,41,1025,0
+"Business block 5",Workplace,1144.08,-201.095,42,100,4,4,100,0
+"ML WATERWORKS PURIFIED DRINKING WATER",Workplace,765.708,-170.301,30,175,7,7,175,0
+"Business block 6",Workplace,533.38,-158.133,31,125,5,5,125,0
+"Antipolo del Norte Barangay Health Station",Workplace,636.246,-1482.15,25,100,4,4,100,0
+"Business block 7",Workplace,172.328,-907.121,54,75,3,3,75,0
+"Business block 8",Workplace,165.57,811.146,458,525,20,20,500,0
+"Business block 9",Workplace,-322.69,950.783,37,100,4,4,100,0
+"Jelois Apartment",Workplace,402.817,1206.27,59,150,5,5,125,0
+"R. Residences",Workplace,295.54,947.558,178,225,9,9,225,0
+"Business block 10",Workplace,505.911,829.722,105,200,8,8,200,0
+"Business block 11",Workplace,313.188,805.56,56,150,6,6,150,0
+"Business block 12",Workplace,1186.25,695.924,35,125,5,5,125,0
+"Business block 13",Workplace,-318.132,-452.914,170,300,12,12,300,0
+"Business block 14",Workplace,-1481.61,930.595,99,200,8,8,200,0
+"Business block 15",Workplace,-1320,451.99,40,100,4,4,100,0
+"Business block 16",Workplace,-1057.11,393.012,27,100,4,4,100,0
+"Business block 17",Workplace,-552.243,-497.592,39,75,3,3,75,0
+"The Capuchin Retreat Center",Mall,-1080.8,-1056.15,98,200,12,9,225,0
+"Business block 18",Workplace,-844.912,-358.444,40,100,4,4,100,0
+"Business block 19",Workplace,-1157.45,-527.18,92,225,9,9,225,0
+"Narkabowl",Workplace,-1484.22,22.5958,231,350,14,14,350,0
+"Business block 20",Workplace,-1073.03,-422.435,69,100,4,4,100,0
+"Dad's Inn",Workplace,-1544.98,-176.612,82,125,5,5,125,0
+"El Grande Residencia Events Venue",Workplace,-1290.39,1202.16,49,200,8,8,200,0
+"Business block 21",Workplace,-142.168,-514.877,92,225,9,9,225,0
+"Business block 22",Workplace,-334.392,1300.46,26,125,5,5,125,0
+"Business block 23",Workplace,-704.732,321.402,35,100,4,4,100,0
+"Business block 24",Workplace,-726.675,-944.31,31,275,11,11,275,0
+"Business block 25",Workplace,-798.015,-539.855,111,225,9,9,225,0
+"Business block 26",Workplace,-3736.35,-5311.71,35,150,6,6,150,0
+"Business block 27",Workplace,-1705.89,84.89,143,300,12,12,300,0
+"De La Salle Lipa Sentrum",Workplace,-1776.03,38.9906,543,750,28,28,700,0
+"Jose Rizal Noli Building",Workplace,-1947.31,108.64,38,175,7,7,175,0
+"Business block 28",Workplace,-1284.02,-2535.84,86,150,6,6,150,0
+"Business block 29",Workplace,-1192.18,-2489.3,25,200,8,8,200,0
+"7-Eleven",Workplace,-3048.07,185.886,1061,1125,45,45,1125,0
+"Chinabank",Workplace,-2233.13,-105.25,139,225,9,9,225,0
+"Saint Anthony of Padua (Bolbok) Parish",Workplace,-1609.01,-1904.25,83,175,7,7,175,0
+"Wa-thirst",Workplace,-2637.33,82.0785,308,400,6,6,150,0
+"Business block 30",Workplace,886.585,-1545.49,40,100,4,4,100,0
+"Business block 31",Workplace,30.2811,-3394.19,58,175,7,7,175,0
+"Business block 32",Workplace,1078.5,-2354.79,348,450,18,18,450,0
+"Business block 33",Workplace,1196.41,-2429.11,27,200,8,8,200,0
+"Business block 34",Workplace,1324.67,-2803.89,371,500,20,20,500,0
+"Lokal ng Kayumanggi",Workplace,-589.208,-1837.19,28,200,8,8,200,0
+"Business block 35",Workplace,-2974.95,-2442.71,53,175,7,7,175,0
+"Business block 36",Workplace,-2821.65,-3056.46,38,175,7,7,175,0
+"Business block 37",Workplace,-2742.6,-2786.27,56,125,5,5,125,0
+"Business block 38",Workplace,-2657.8,-4109.91,45,225,9,9,225,0
+"Business block 39",Workplace,-2673.8,-3162.74,51,250,10,10,250,0
+"Business block 40",Workplace,-2616.28,-3712.17,35,175,7,7,175,0
+"Business block 41",Workplace,-2283.39,-2195.96,158,250,10,10,250,0
+"Rojan Fuel Express",Workplace,-2134.08,-3004.61,56,200,8,8,200,0
+"Business block 42",Workplace,-2075.44,-3273.1,28,75,3,3,75,0
+"Business block 43",Workplace,-2024.31,-3467.99,81,275,11,11,275,0
+"Business block 44",Workplace,-1981.22,-3175.17,29,200,8,8,200,0
+"Business block 45",Workplace,-1922.79,-3076.22,25,175,7,7,175,0
+"Business block 46",Workplace,-1948.19,-3866.61,103,200,8,8,200,0
+"Business block 47",Workplace,-1830.91,-3391.87,26,150,6,6,150,0
+"Business block 48",Workplace,-1946.52,-4126.21,25,100,4,4,100,0
+"Business block 49",Workplace,-1795.75,-2064.58,45,200,8,8,200,0
+"Business block 50",Workplace,-1596.73,-2726.99,28,125,5,5,125,0
+"Business block 51",Workplace,-1579.33,-2312.99,54,125,5,5,125,0
+"Business block 52",Workplace,-1397.11,-2963.87,229,325,13,13,325,0
+"Business block 53",Workplace,-1473.11,-3301.76,209,375,15,15,375,0
+"Business block 54",Workplace,-1296.22,-2749.59,33,100,4,4,100,0
+"Business block 55",Workplace,-1383.97,-2828.66,56,125,5,5,125,0
+"Business block 56",Workplace,-1030.82,-2492.73,28,125,5,5,125,0
+"Business block 57",Workplace,-1491.79,-3713.14,28,125,5,5,125,0
+"Business block 58",Workplace,-1298.49,-4179.86,52,150,6,6,150,0
+"Business block 59",Workplace,-2906.91,-1679.61,201,350,14,14,350,0
+"SLD Events Pavillion",Workplace,896.575,-1748.99,161,225,9,9,225,0
+"Business block 60",Workplace,-1872.62,-1335.68,45,125,5,5,125,0
+"Business block 61",Workplace,-1533.47,-1027.42,48,150,6,6,150,0
+"ELN Centro",Workplace,-2005.54,-22.5878,40,150,6,6,150,0
+"Divina Pastora Parish",Workplace,-2744.18,-127.011,40,50,1,1,25,0
+"Ydnar's Apartment Residences",Workplace,-2624.77,-1016.47,36,100,3,3,75,0
+"Rotary Club of Lipa",Workplace,-1742.15,-312.215,38,100,4,4,100,0
+"Business block 62",Workplace,-1788.75,-704.652,54,100,4,4,100,0
+"Business block 63",Workplace,-1536.76,207.201,41,150,6,6,150,0
+"House of Priest",Workplace,-2287.58,-1184.26,53,125,5,5,125,0
+"Business block 64",Workplace,-2038.22,91.4033,71,150,6,6,150,0
+"Business block 65",Workplace,1028.78,-2499.62,524,650,26,26,650,0
+"Business block 66",Workplace,-2829.83,-40.5,27,150,6,6,150,0
+"Business block 67",Workplace,-2971.64,-773.776,32,175,7,7,175,0
+"Business block 68",Workplace,-1516.38,-1844.99,63,150,6,6,150,0
+"Business block 69",Workplace,-1823.42,-420.855,25,150,6,6,150,0
+"Business block 70",Workplace,439.705,-1803.8,45,125,5,5,125,0
+"Lipa Animal Bite Center/Social Hygiene Clinic",Mall,41.3481,1776.01,713,750,63,41,1025,0
+"Business block 71",Workplace,559.498,2450.74,339,425,17,17,425,0
+"Business block 72",Workplace,-1860.86,2100.68,105,200,8,8,200,0
+"Marawoy Barangay Hall",Workplace,170.737,2508.38,54,175,7,7,175,0
+"First Manhattan Integrated Management Corporation",Workplace,-151.041,1566.34,904,1000,39,39,975,0
+"Business block 73",Workplace,-1586.69,3934.49,50,125,5,5,125,0
+"Shell",Hospital,330.845,3001.47,125,200,15,12,300,0
+"Iglesia ni Cristo",Workplace,1074.7,3458.57,166,225,9,9,225,0
+"Business block 74",Workplace,-143.134,2587.51,100,150,6,6,150,0
+"Business block 75",Workplace,216.464,3100.6,155,250,10,10,250,0
+"Santo Niño Parish Church",Workplace,-125.003,3242.52,125,225,9,9,225,0
+"Levitown Market",Market,219.679,3233.01,86,175,14,5,125,0
+"Business block 76",Hospital,-131.267,1698.57,335,350,38,24,600,0
+"Business block 77",Workplace,1256.67,2515.12,111,150,6,6,150,0
+"Business block 78",Workplace,1174.18,2344.24,97,225,9,9,225,0
+"Lipa City Convention Center",Mall,1275.09,2413.12,97,125,8,5,125,0
+"Business block 79",Workplace,-1740.39,3901.83,58,100,4,4,100,0
+"Business block 80",Workplace,-330.741,3091.84,88,175,7,7,175,0
+"Southern Tagalog Integrated Agricultural Research Center",Mall,269.73,1880.8,240,350,26,15,375,0
+"Business block 81",Workplace,-1078.12,4635.28,28,150,6,6,150,0
+"Business block 82",Workplace,-1560.33,3198.94,42,100,4,4,100,0
+"Business block 83",Workplace,-322.764,1786.39,103,275,11,11,275,0
+"Business block 84",Workplace,190.561,2141.41,37,100,4,4,100,0
+"Business block 85",Workplace,1017.38,2448.81,61,100,4,4,100,0
+"Business block 86",Workplace,368.323,2074.87,52,200,8,8,200,0
+"Business block 87",Workplace,1013.71,1601.51,61,200,8,8,200,0
+"Business block 88",Workplace,260.468,1590.56,57,200,8,8,200,0
+"Business block 89",Workplace,-2518.84,724.302,30,100,4,4,100,0
+"Business block 90",Workplace,-2822.26,661.67,29,100,4,4,100,0
+"Business block 91",Workplace,-2477.46,2534.17,53,100,4,4,100,0
+"Business block 92",Workplace,-169.277,2874.42,95,200,8,8,200,0
+"Business block 93",Workplace,342.793,2873.22,35,150,6,6,150,0
+"Business block 94",Workplace,469.813,3233.49,84,175,7,7,175,0
+"Business block 95",Workplace,142.712,2842.84,42,150,6,6,150,0
+"Business block 96",Workplace,282.415,3515.29,36,275,11,11,275,0
+"Business block 97",Workplace,949.247,3016.3,396,450,18,18,450,0
+"Business block 98",Workplace,1027.42,3063.99,364,475,19,19,475,0
+"Business block 99",Workplace,166.025,3491.84,44,125,5,5,125,0
+"Business block 100",Workplace,-768.898,1944.26,26,125,5,5,125,0
+"Jei & Jay Staycation",Workplace,142.018,4344.63,86,250,10,10,250,0
+"Business block 101",Workplace,360.427,4747.97,432,500,20,20,500,0
+"Business block 102",Workplace,44.8427,3424.26,80,175,7,7,175,0
+"Business block 103",Workplace,-1759.84,513.742,27,150,6,6,150,0
+"Business block 104",Workplace,-1532.77,1085.93,42,100,4,4,100,0
+"Archbishop of Lipa's Residence",Workplace,-1549.33,334.161,56,125,5,5,125,0
+"Business block 105",Workplace,74.7433,3127.58,523,600,24,24,600,0
+"Business block 106",Workplace,287.097,2263.19,43,75,3,3,75,0
+"DENR-CENRO Lipa City",Workplace,459.528,2300.52,39,125,5,5,125,0
+"Chechu Mart",Workplace,-2983.03,442.34,25,175,7,7,175,0
+"Business block 107",Workplace,779.31,1640.43,45,150,6,6,150,0
+"Business block 108",Workplace,179.451,2389.73,53,125,5,5,125,0
+"Business block 109",Workplace,-1503.63,2644.54,748,775,30,30,750,0
+"Business block 110",Workplace,-1334.67,3156.42,41,150,6,6,150,0
+"Business block 111",Workplace,-1284.36,3020.84,83,150,6,6,150,0
+"Business block 112",Workplace,-1508.02,3303.48,73,150,6,6,150,0
+"Business block 113",Workplace,-1300.23,3265.69,137,200,8,8,200,0
+"Business block 114",Workplace,-1188.96,3193.65,330,375,15,15,375,0
+"Business block 115",Workplace,-3057.44,2854.69,67,225,9,9,225,0
+"Business block 116",Workplace,-430.344,3330.54,29,100,4,4,100,0
+"Business block 117",Workplace,5560.38,-1683.12,50,125,5,5,125,0
+"Business block 118",Workplace,2357.47,-887.576,29,100,4,4,100,0
+"Business block 119",Workplace,3123.23,-222.09,27,125,5,5,125,0
+"Business block 120",Workplace,2500.92,-1408.08,264,350,14,14,350,0
+"Business block 121",Workplace,2596.24,-55.5795,87,150,6,6,150,0
+"Business block 122",Workplace,3168.78,-1824.24,295,425,17,17,425,0
+"Business block 123",Workplace,2985.85,-1527.97,220,275,11,11,275,0
+"Business block 124",Workplace,3053.58,-1699.09,35,125,5,5,125,0
+"Business block 125",Workplace,2703,-549.336,43,100,4,4,100,0
+"Business block 126",Workplace,1462.44,-3118.83,66,200,8,8,200,0
+"Business block 127",Workplace,1522.69,-3775.05,33,125,5,5,125,0
+"Business block 128",Workplace,2442.69,-2975.07,128,300,12,12,300,0
+"Business block 129",Workplace,2609.71,-3353.97,57,200,8,8,200,0
+"Business block 130",Workplace,2737.17,-3347.22,48,150,6,6,150,0
+"Business block 131",Workplace,2722.79,-4009.78,88,100,4,4,100,0
+"Business block 132",Workplace,2758.35,-4194.53,211,400,16,16,400,0
+"Business block 133",Workplace,2883.14,-3468.99,243,325,13,13,325,0
+"Business block 134",Workplace,4463.48,-3263.36,919,1025,41,41,1025,0
+"Business block 135",Workplace,4542.16,-3031.28,118,225,9,9,225,0
+"Business block 136",Workplace,3724.42,-2433.68,251,375,15,15,375,0
+"Business block 137",Workplace,5172.7,224.78,102,150,6,6,150,0
+"Business block 138",Workplace,3896.94,-1750.98,109,200,8,8,200,0
+"Business block 139",Workplace,3377.4,-67.4775,27,125,5,5,125,0
+"Business block 140",Workplace,4675.9,-3212.34,78,125,5,5,125,0
+"Business block 141",Workplace,1678.79,258.35,35,100,4,4,100,0
+"Business block 142",Workplace,1667.13,9269.94,49,150,6,6,150,0
+"Business block 143",Workplace,2097.44,9610.16,382,550,22,22,550,0
+"Business block 144",Workplace,1842.56,9495.88,375,475,19,19,475,0
+"Business block 145",Workplace,1573.57,9051.47,408,475,19,19,475,0
+"Business block 146",Workplace,1944.4,9183.11,495,600,24,24,600,0
+"Country Club",Workplace,2791.34,2340.68,116,150,6,6,150,0
+"Golf Club",Workplace,2800.48,2200.94,178,250,10,10,250,0
+"Guesthouse",Workplace,2863.73,2458.83,74,175,7,7,175,0
+"Fr. Jun Quiambao Parish Hall",Workplace,3454.81,3258.32,119,200,8,8,200,0
+"Dagatan Barangay Hall",Workplace,1836.95,2699.38,39,150,6,6,150,0
+"Condemedteo",Workplace,2218.85,2698.59,125,200,8,8,200,0
+"Business block 147",Workplace,3023.99,621.715,32,200,8,8,200,0
+"Petron",Workplace,1618.23,2658.91,208,325,13,13,325,0
+"Kolehiyo ng Lungsod ng Lipa Gym",Workplace,1355.1,2249.67,44,150,6,6,150,0
+"Business block 148",Workplace,4822.12,299.747,45,100,4,4,100,0
+"Business block 149",Workplace,4816.31,418.905,27,100,4,4,100,0
+"Business block 150",Workplace,4473.75,1812.74,31,225,9,9,225,0
+"Business block 151",Workplace,2204.5,2320.74,64,125,5,5,125,0
+"The Suites",Workplace,2796.45,2586.62,153,250,10,10,250,0
+"Business block 152",Workplace,2977.39,2476.69,35,125,5,5,125,0
+"Business block 153",Workplace,2694.97,2600.99,31,75,3,3,75,0
+"Business block 154",Workplace,2497.09,2099.27,32,150,6,6,150,0
+"Business block 155",Workplace,2024.45,2196.43,32,125,5,5,125,0
+"Business block 156",Workplace,3701.12,670.862,105,300,12,12,300,0
+"Business block 157",Workplace,1871.49,1812.15,92,150,6,6,150,0
+"Business block 158",Workplace,3683.69,875.549,88,150,6,6,150,0
+"Business block 159",Workplace,3512.18,952.07,30,75,3,3,75,0
+"Business block 160",Workplace,1932.68,1555.79,104,250,10,10,250,0
+"Business block 161",Workplace,4758.39,4604.28,57,175,7,7,175,0
+"Business block 162",Workplace,5091.15,4681.88,65,100,4,4,100,0
+"Business block 163",Workplace,1565.57,2746.04,34,150,6,6,150,0
+"Business block 164",Workplace,1443.5,2643.42,107,250,9,9,225,0
+"Business block 165",Workplace,1916.33,3355.73,39,100,4,4,100,0
+"Business block 166",Workplace,2166.83,3527.53,34,100,4,4,100,0
+"Business block 167",Workplace,2030.16,3856.67,30,125,5,5,125,0
+"Business block 168",Workplace,2677.31,2836.47,26,150,6,6,150,0
+"Business block 169",Workplace,3182.1,3827.65,42,100,4,4,100,0
+"Business block 170",Workplace,3238.84,3665.25,54,150,6,6,150,0
+"Talisay Barangay Hall",Workplace,4675.72,3260.28,32,275,11,11,275,0
+"Business block 171",Workplace,5239.9,4509.96,25,75,3,3,75,0
+"Business block 172",Workplace,3366.35,1656.55,47,125,5,5,125,0
+"Business block 173",Workplace,1774.16,2599.8,40,150,6,6,150,0
+"Business block 174",Workplace,1277.99,7830.25,108,175,7,7,175,0
+"Business block 175",Workplace,-2988.24,6228.55,37,150,6,6,150,0
+"Business block 176",Workplace,-1045.19,4996.31,26,125,5,5,125,0
+"Business block 177",Workplace,266.862,4827.1,1137,1150,46,46,1150,0
+"Business block 178",Workplace,908.907,5967.7,488,500,20,20,500,0
+"Business block 179",Workplace,805.48,6022.21,126,275,11,11,275,0
+"Business block 180",Workplace,707.605,7619.06,113,200,8,8,200,0
+"Business block 181",Workplace,765.223,7509.42,2051,2150,86,86,2150,0
+"Business block 182",Workplace,267.509,5858.18,54,125,5,5,125,0
+"Business block 183",Workplace,550.197,5992.95,621,650,26,26,650,0
+"Business block 184",Workplace,869.412,5559.85,50,150,6,6,150,0
+"Business block 185",Workplace,-1185.2,4864.9,25,150,6,6,150,0
+"Business block 186",Workplace,1046.47,7260.4,63,125,5,5,125,0
+"Business block 187",Workplace,1014.87,7437.62,287,475,19,19,475,0
+"Business block 188",Workplace,1052.75,7118.48,39,125,5,5,125,0
+"Business block 189",Workplace,1077.35,7645.76,47,125,5,5,125,0
+"Business block 190",Workplace,1247.11,7563,829,950,38,38,950,0
+"Business block 191",Workplace,1317.15,7692.04,44,100,4,4,100,0
+"Business block 192",Hospital,189.68,7202.39,261,325,24,15,375,0
+"Business block 193",Workplace,1386.77,6468.66,1205,1275,51,51,1275,0
+"Business block 194",Workplace,1171.51,6331.67,338,475,19,19,475,0
+"Nestle Cereals Production Plant",Workplace,-6027.07,-438.083,383,475,19,19,475,0
+"Business block 195",Workplace,-6078.51,-364.174,196,275,11,11,275,0
+"Canteen",Workplace,-5846.68,-315.089,217,250,10,10,250,0
+"Milo production Plant",Workplace,-5872.37,-415.279,479,550,22,22,550,0
+"Business block 196",Workplace,-6329.23,-1439.23,43,175,7,7,175,0
+"Business block 197",Workplace,-4095.5,-430.933,77,200,8,8,200,0
+"Business block 198",Workplace,-3369.44,196.229,156,250,10,10,250,0
+"Rural Bank of Mount Malarayat",Workplace,-4471.04,-140.346,49,75,3,3,75,0
+"St Benedict Monastery Chapel",Workplace,-6849.79,-1635.72,76,250,10,10,250,0
+"Business block 199",Workplace,-4830.58,-675.687,244,300,12,12,300,0
+"Choice Steel Hardware and Construction Supply",Workplace,-5161.89,-978.81,74,150,6,6,150,0
+"Mac Nel Building",Workplace,-5388.97,-1112.9,38,100,4,4,100,0
+"Business block 200",Workplace,-7052.48,-363.575,30,125,5,5,125,0
+"Jesus Christ the Refuge and Life Church",Workplace,-6755.15,-1318.6,145,175,7,7,175,0
+"Business block 201",Workplace,-6560.06,-1081.91,133,175,7,7,175,0
+"Business block 202",Workplace,-5707.87,-1930.95,121,275,11,11,275,0
+"Business block 203",Workplace,-5454.18,-1847.16,46,150,6,6,150,0
+"Aquamarine Recreational Center: The Event Center",Mall,-5807.85,-1688.08,231,350,25,17,425,0
+"Business block 204",Workplace,-5659.38,-281.442,71,225,9,9,225,0
+"Business block 205",Workplace,-5607.62,-1414.51,157,200,8,8,200,0
+"Leon Force Convenience Store",Workplace,-5867.96,-1363.91,59,100,4,4,100,0
+"Business block 206",Workplace,-5694.72,-674.805,257,425,17,17,425,0
+"Business block 207",Workplace,-5714.1,-1351.64,27,75,3,3,75,0
+"Business block 208",Workplace,-5564.1,-804.615,36,125,5,5,125,0
+"Business block 209",Workplace,-5548.36,-550.81,29,175,7,7,175,0
+"Business block 210",Workplace,-5075.97,-2506.07,41,150,6,6,150,0
+"Business block 211",Workplace,-5106.99,-2321.53,45,125,5,5,125,0
+"Business block 212",Workplace,-4351.95,-3725.93,232,275,11,11,275,0
+"Business block 213",Workplace,-4419.29,-2548.78,79,250,10,10,250,0
+"Business block 214",Workplace,-4427.85,-3472.46,88,225,9,9,225,0
+"Business block 215",Workplace,-4289.61,-3013.88,34,100,4,4,100,0
+"Business block 216",Workplace,-4175.01,-2528.82,30,100,4,4,100,0
+"Business block 217",Workplace,-3955.24,-2262.96,121,175,7,7,175,0
+"Business block 218",Workplace,-3774.35,-2959.92,95,200,8,8,200,0
+"Business block 219",Workplace,-3529.79,-2555.11,71,125,5,5,125,0
+"Business block 220",Workplace,-3232.59,-2932.58,45,125,5,5,125,0
+"Business block 221",Workplace,-5308.9,-1847.1,63,125,5,5,125,0
+"Business block 222",Workplace,-4634.92,-1055.33,68,125,5,5,125,0
+"Business block 223",Workplace,-3605.15,-904.355,209,300,12,12,300,0
+"Business block 224",Workplace,-4024.66,-1497.46,71,150,6,6,150,0
+"Business block 225",Workplace,-4139.12,-73.7383,42,100,4,4,100,0
+"Business block 226",Workplace,-3461.08,-123.78,37,75,3,3,75,0
+"Phoenix",Workplace,-4237.78,-167.022,29,125,5,5,125,0
+"Business block 227",Workplace,-4013.97,-258.941,47,100,4,4,100,0
+"Business block 228",Workplace,-5390.31,-348.665,64,175,7,7,175,0
+"Business block 229",Workplace,-5229.86,-789.935,177,225,9,9,225,0
+"Business block 230",Workplace,-5380.08,-482.624,188,275,11,11,275,0
+"Business block 231",Workplace,-4247.63,151.514,40,75,3,3,75,0
+"Irori",Workplace,-4595.51,173.542,54,100,4,4,100,0
+"Business block 232",Workplace,-4495.17,-464.825,92,150,6,6,150,0
+"Business block 233",Workplace,-3336.75,-1570.3,32,75,3,3,75,0
+"Business block 234",Workplace,-6314.45,-599.807,71,150,6,6,150,0
+"Business block 235",Workplace,-6414.34,-581.345,40,125,5,5,125,0
+"Business block 236",Workplace,-6008.3,-1309.52,50,150,6,6,150,0
+"Business block 237",Workplace,-5494.48,-1233.25,39,125,5,5,125,0
+"Business block 238",Workplace,-6982.9,-1426.1,251,400,16,16,400,0
+"Archdiocesan Shrine and Parish of St. Vincent Ferrer",Workplace,-5391.24,-946.933,52,100,4,4,100,0
+"Business block 239",Workplace,119.335,-4730.26,232,300,12,12,300,0
+"Business block 240",Workplace,-58.5935,-6351.26,182,325,13,13,325,0
+"Business block 241",Workplace,-889.096,-6165.57,33,100,4,4,100,0
+"Business block 242",Workplace,-568.045,-6549.91,141,200,8,8,200,0
+"Business block 243",Workplace,-522.388,-5719.3,42,150,6,6,150,0
+"Business block 244",Workplace,30.7814,-6564.48,46,125,5,5,125,0
+"Business block 245",Workplace,-150.905,-5744.43,32,150,6,6,150,0
+"Business block 246",Workplace,-1043.14,-7584.29,40,125,5,5,125,0
+"Business block 247",Workplace,-2536.35,-7794.38,134,325,13,13,325,0
+"Business block 248",Workplace,-1697.23,-7969.06,43,125,5,5,125,0
+"Business block 249",Workplace,-1841.83,-8149.55,47,100,4,4,100,0
+"Business block 250",Workplace,-1252.38,-7117.79,78,125,5,5,125,0
+"Business block 251",Workplace,-1546.1,-7249.56,31,75,3,3,75,0
+"Business block 252",Workplace,-356.233,-6079.39,39,175,7,7,175,0
+"Business block 253",Workplace,-50.5906,-5570.18,35,200,8,8,200,0
+"Business block 254",Workplace,487.917,-5390.9,38,175,7,7,175,0
+"Business block 255",Workplace,473.058,-5683.71,186,275,11,11,275,0
+"Business block 256",Workplace,550.285,-5485.96,35,125,5,5,125,0
+"Business block 257",Workplace,237.435,-8122.45,47,250,10,10,250,0
+"Business block 258",Workplace,948.675,-5762.92,34,175,7,7,175,0
+"Business block 259",Workplace,998.097,-6402.31,44,75,3,3,75,0
+"Business block 260",Workplace,-2783.91,-4521.1,26,75,3,3,75,0
+"Business block 261",Workplace,-1894.8,-4279.87,177,225,9,9,225,0
+"Business block 262",Workplace,-1700.86,-4731.19,31,125,5,5,125,0
+"Business block 263",Workplace,-1645.81,-4569.2,32,125,5,5,125,0
+"Business block 264",Workplace,-1502.82,-4462.38,89,200,8,8,200,0
+"Business block 265",Workplace,-1082.63,-4617.12,25,50,2,2,50,0
+"Business block 266",Workplace,-728.198,-6050.18,34,75,3,3,75,0
+"Business block 267",Workplace,-706.024,-6329.47,26,125,5,5,125,0
+"Business block 268",Workplace,-766.197,-6517.94,28,100,4,4,100,0
+"Business block 269",Workplace,-2562.28,-5197.74,58,175,7,7,175,0
+"Business block 270",Workplace,-235.62,-8526.48,46,125,5,5,125,0
+"Living Water",Workplace,-1346.81,-5903.61,37,175,7,7,175,0
+"Business block 271",Workplace,-5129.85,518.668,162,200,8,8,200,0
+"Bulwagang Malipunyo",Workplace,-4247.45,656.779,180,275,11,11,275,0
+"Fernando Air Base Chapel",Workplace,-4033.17,526.988,84,225,9,9,225,0
+"Business block 272",Workplace,-3742.39,846.028,436,500,20,20,500,0
+"Business block 273",Workplace,-3395.21,1308.48,68,200,8,8,200,0
+"Business block 274",Workplace,-4119.08,890.718,50,175,7,7,175,0
+"Business block 275",Workplace,-3902.01,1012.16,42,125,5,5,125,0
+"City Sleep Inn",Workplace,-3442.84,418.408,114,200,7,7,175,0
+"Business block 276",Workplace,-4158.08,509.875,38,150,6,6,150,0
+"Business block 277",Workplace,-4278.52,373.911,111,200,8,8,200,0
+"Business block 278",Workplace,-4478.12,367.92,32,150,6,6,150,0
+"Business block 279",Workplace,-5151.76,1720.88,34,100,4,4,100,0
+"Business block 280",Workplace,-4719.06,1958.56,67,150,6,6,150,0
+"Business block 281",Workplace,-3898.43,2584.4,76,175,7,7,175,0
+"Business block 282",Workplace,-4896.98,896.587,52,250,10,10,250,0
+"Business block 283",Hospital,-3938.41,604.381,399,500,43,22,550,0
+"Business block 284",Workplace,-3312.77,545.365,38,150,6,6,150,0
+"Business block 285",Workplace,-5385.6,365.862,81,200,8,8,200,0
+"Mataasnakahoy Cockpit",Workplace,-4997.47,648.443,71,125,5,5,125,0
+"Business block 286",Workplace,-4668.28,353.105,82,200,8,8,200,0
+"Business block 287",Workplace,-8570.53,-1549.79,76,225,9,9,225,0
+"Business block 288",Workplace,-8157.91,-1358.31,41,200,8,8,200,0
+"Business block 289",Workplace,-8749.3,-980.471,37,200,8,8,200,0
+"Business block 290",Workplace,-7671.62,-1532.75,252,350,14,14,350,0
+"Business block 291",Workplace,1538.72,8732.27,500,550,22,22,550,0
+"Business block 292",Workplace,1461.26,9044.2,385,400,16,16,400,0
+"Business block 293",Workplace,1854.44,8239.11,233,275,11,11,275,0
+"Business block 294",Workplace,1854.17,8141.13,133,225,9,9,225,0
+"Business block 295",Workplace,1502.76,8853.9,361,475,19,19,475,0
+"Business block 296",Workplace,1618.06,8930.46,107,200,8,8,200,0
+"Business block 297",Workplace,1785.51,8558.92,52,200,8,8,200,0
+"Business block 298",Workplace,2816.44,6738.39,227,250,10,10,250,0
+"Business block 299",Workplace,2948.58,6621.73,59,150,6,6,150,0
+"Business block 300",Workplace,1681.88,7938.67,1720,1750,70,70,1750,0
+"Business block 301",Workplace,2701.98,7668.33,41,75,3,3,75,0
+"Business block 302",Workplace,1904.32,5732.35,28,100,4,4,100,0
+"Business block 303",Workplace,2009.18,5770.03,148,225,9,9,225,0
+"Business block 304",Workplace,1954.56,9093.26,33,125,5,5,125,0
+"Business block 305",Workplace,1825.52,7785.76,1371,1450,58,58,1450,0
+"Business block 306",Workplace,1983.46,8390.52,166,200,8,8,200,0
+"Business block 307",Workplace,1440.2,7155.72,997,1050,42,42,1050,0
+"Business block 308",Workplace,1442.23,6748.61,52,200,8,8,200,0
+"Business block 309",Workplace,-3149.57,6711.68,99,250,10,10,250,0
+"Business block 310",Workplace,1056.19,-8857.14,194,300,12,12,300,0
+"Business block 311",Workplace,-209.722,-8648.17,87,150,6,6,150,0
+"Business block 312",Workplace,3683.07,-4571.53,51,150,6,6,150,0
+"Business block 313",Workplace,1979.43,-6767.31,35,200,8,8,200,0
+"Business block 314",Workplace,1763.64,-6792.39,88,150,6,6,150,0
+"Business block 315",Workplace,1941.74,-5616.87,38,200,8,8,200,0
+"Business block 316",Workplace,2308.43,-6320,44,125,5,5,125,0
+"Business block 317",Workplace,3102.59,-5193.14,25,50,2,2,50,0
+"Business block 318",Workplace,3263.07,-5098.05,173,350,14,14,350,0
+"Business block 319",Workplace,4604.27,-4602.88,36,125,5,5,125,0
+"Business block 320",Workplace,2016.36,-8023.24,90,200,8,8,200,0
+"Business block 321",Workplace,5452.4,-4713.87,122,300,12,12,300,0
+"Business block 322",Workplace,5248.75,-4744.26,106,250,10,10,250,0
+"Business block 323",Workplace,3222.87,-4187.76,44,175,7,7,175,0
+"Business block 324",Workplace,3123.47,-7297.03,210,350,14,14,350,0
+"Business block 325",Workplace,2760.58,-7750.22,81,325,13,13,325,0
+"Business block 326",Workplace,6241.07,-1749.23,93,125,5,5,125,0
+"Business block 327",Workplace,9063.93,-6003.56,42,100,4,4,100,0
+"Business block 328",Workplace,10373.2,-6190.42,28,175,7,7,175,0
+"Mataas na Lupa / Robinsons (to STAR) via Southern Tagalog Arterial Road",Off-map,-3098.58,-648.35,-1,18050,722,722,18050,1
+"Malvar (to Tanauan / Sto. Tomas) via Southern Tagalog Arterial Road",Off-map,-1497,3996.36,-1,13500,539,539,13475,1
+"Mataas na Lupa / Robinsons (to STAR) via President Jose P. Laurel Highway",Off-map,-6109.22,-1866.64,-1,6100,244,244,6100,1
+"Malvar (to Tanauan / Sto. Tomas) via President Jose P. Laurel Highway",Off-map,210.1,7389.29,-1,7275,291,291,7275,1
+"Mataas na Lupa / Robinsons (to STAR) via National Highway 433",Off-map,-7647.54,-1656.53,-1,3775,151,151,3775,1
+"Tambo exit (STAR Tollway) via Alaminos-Lipa Road",Off-map,5192.74,4779.87,-1,7850,314,314,7850,1
+"San Jose (to Batangas City) via Ibaan-Rosario Road",Off-map,-1411.61,-12662.4,-1,650,15,15,375,1
+"San Jose (to Batangas City) via Lipa - Ibaan Provincial Road",Off-map,-1816.39,-8856.17,-1,2900,116,116,2900,1
+"Cuenca via Ona - Lodlod Road",Off-map,-4823.37,-3602.93,-1,6575,254,254,6350,1
+"Malvar (to Tanauan / Sto. Tomas) via L. P. Leviste Road",Off-map,2260.57,8872.4,-1,3575,143,143,3575,1
+"Mataas na Lupa / Robinsons (to STAR) via map edge",Off-map,-8724.45,-1397.88,-1,2275,91,91,2275,1
+"San Jose (to Batangas City) via map edge",Off-map,-3288.86,-8344.69,-1,3025,121,121,3025,1
